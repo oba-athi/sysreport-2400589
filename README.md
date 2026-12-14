@@ -7,3 +7,4 @@ chmod +x sysreport.sh
 
 ## Cách sử dụng
 ./sysreport.sh report_2400589.txt
+# Note: CPU temperature enhancement tracked in issue.
