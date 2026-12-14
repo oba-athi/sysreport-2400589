@@ -1,3 +1,4 @@
 report_*.txt
 tmp/
 *.log
+# Ignore extra backup files
