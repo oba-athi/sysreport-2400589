@@ -14,7 +14,7 @@ collect_report() {
     {
         echo "=== BAO CAO HE THONG LINUX ==="
         echo "Thoi diem tao bao cao: $(date '+%Y-%m-%d %H:%M:%S')"
-        echo "Ten may (LOI): $(hostname)"
+        echo "Ten may (Hostname): $(hostname)"
         echo "Phien ban kernel: $(uname -r)"
         echo ""
         echo "--- Dung luong RAM (free -h) ---"
